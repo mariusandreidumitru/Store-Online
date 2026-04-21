@@ -27,16 +27,27 @@ Bază de date: MySQL.
 
 📂 Structura Proiectului
 index.php - Pagina principală cu slider de produse și chatbot.
+<img width="1917" height="1034" alt="image" src="https://github.com/user-attachments/assets/b5e247ed-dce0-4754-9057-02230ba21530" />
+
 
 produse.php - Galeria de produse cu filtre și căutare.
 
+<img width="1912" height="1026" alt="image" src="https://github.com/user-attachments/assets/1a3f7418-b3ec-44c3-b006-7a7485968c9b" />
+<img width="1919" height="1033" alt="image" src="https://github.com/user-attachments/assets/73e8210a-c760-44a1-8622-2ced306a3de2" />
+
+
 finalizare_comanda.php - Formularul de checkout și procesarea plății (simulare).
+<img width="1918" height="1028" alt="image" src="https://github.com/user-attachments/assets/01721097-333a-4230-865e-e6bc2d0ba6ff" />
 
 login.php / register.php - Modulele de securitate și acces.
+<img width="1919" height="1031" alt="image" src="https://github.com/user-attachments/assets/2d20ad2e-754d-4df3-b8b2-47f48389ceaf" />
+<img width="1918" height="1031" alt="image" src="https://github.com/user-attachments/assets/b47a8427-8385-4a79-9044-2b937da3d417" />
 
 vizualizare_awb.php - Interfața pentru generarea etichetei de transport.
+<img width="1918" height="1031" alt="image" src="https://github.com/user-attachments/assets/f7d118b7-3440-4b0f-8af6-f9c087339bb5" />
 
 setari.php - Gestionarea contului de utilizator.
+<img width="1919" height="1027" alt="image" src="https://github.com/user-attachments/assets/8b525357-2bec-4c34-b208-db66d2707d28" />
 
 config.php - Fișierul de configurare pentru conexiunea la baza de date.
 
