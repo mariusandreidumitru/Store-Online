@@ -56,6 +56,5 @@ Clonează repository-ul în folderul htdocs al serverului tău local (XAMPP/WAMP
 
 Importă fișierul SQL (care trebuie creat din baza ta de date) în PHPMyAdmin.
 
-Configurează credențialele bazei de date în config.php.
 
 Accesează proiectul prin localhost/nume-proiect/index.php.
